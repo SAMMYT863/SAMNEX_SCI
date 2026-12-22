@@ -1,0 +1,386 @@
+
+* {
+  box-sizing: border-box;
+    margin: 0;
+      padding: 0;
+      }
+
+      body {
+        background: #08051b;
+          color: #ffffff;
+            font-family: Arial, sans-serif;
+              min-height: 100vh;
+                overflow-x: hidden;
+                }
+
+                [hidden] {
+                  display: none !important;
+                  }
+
+                  button {
+                    cursor: pointer;
+                      color: white;
+                        background: linear-gradient(135deg, #25106b, #087bdb);
+                          border: 1px solid #7661ff;
+                            border-radius: 30px;
+                              padding: 13px 22px;
+                                font-weight: bold;
+                                  letter-spacing: 1px;
+                                    box-shadow: 0 0 18px #3422b8;
+                                    }
+
+                                    /* INTRO */
+
+                                    #intro-screen {
+                                      position: fixed;
+                                        inset: 0;
+                                          z-index: 10;
+                                            display: flex;
+                                              justify-content: center;
+                                                align-items: center;
+                                                  overflow: hidden;
+                                                    background: radial-gradient(circle, #151044, #08051b 70%);
+                                                    }
+
+                                                    #electric-canvas {
+                                                      position: absolute;
+                                                        inset: 0;
+                                                          width: 100%;
+                                                            height: 100%;
+                                                            }
+
+                                                            .intro-content {
+                                                              position: relative;
+                                                                z-index: 2;
+                                                                  text-align: center;
+                                                                    padding: 20px;
+                                                                    }
+
+                                                                    .intro-logo {
+                                                                      width: 110px;
+                                                                        height: 110px;
+                                                                          border: 2px solid #4d8dff;
+                                                                            border-radius: 50%;
+                                                                              margin: 0 auto 25px;
+                                                                                display: grid;
+                                                                                  place-items: center;
+                                                                                    font-size: 65px;
+                                                                                      color: #8a7cff;
+                                                                                        box-shadow: 0 0 35px #4b37ff;
+                                                                                          animation: logoPulse 2s infinite;
+                                                                                          }
+
+                                                                                          .intro-content h1 {
+                                                                                            font-size: 35px;
+                                                                                              letter-spacing: 5px;
+                                                                                                text-shadow: 0 0 20px #426fff;
+                                                                                                }
+
+                                                                                                .intro-content h2 {
+                                                                                                  font-size: 13px;
+                                                                                                    letter-spacing: 3px;
+                                                                                                      margin-top: 12px;
+                                                                                                        color: #9c9bff;
+                                                                                                        }
+
+                                                                                                        #intro-status {
+                                                                                                          margin: 22px 0;
+                                                                                                            color: #36baff;
+                                                                                                              letter-spacing: 3px;
+                                                                                                                font-size: 12px;
+                                                                                                                }
+
+                                                                                                                #begin-samnex-btn {
+                                                                                                                  margin-top: 20px;
+                                                                                                                    padding: 16px 30px;
+                                                                                                                      animation: buttonGlow 2s infinite;
+                                                                                                                      }
+
+                                                                                                                      /* PROFILE */
+
+                                                                                                                      #profile-screen {
+                                                                                                                        min-height: 100vh;
+                                                                                                                          justify-content: center;
+                                                                                                                            align-items: center;
+                                                                                                                              text-align: center;
+                                                                                                                                padding: 25px;
+                                                                                                                                }
+
+                                                                                                                                .profile-container {
+                                                                                                                                  width: 100%;
+                                                                                                                                    max-width: 400px;
+                                                                                                                                    }
+
+                                                                                                                                    .profile-geoid {
+                                                                                                                                      width: 150px;
+                                                                                                                                        height: 150px;
+                                                                                                                                          border: 2px solid #438dff;
+                                                                                                                                            border-radius: 50%;
+                                                                                                                                              margin: 0 auto 35px;
+                                                                                                                                                box-shadow: 0 0 35px #3625ff;
+                                                                                                                                                  display: grid;
+                                                                                                                                                    place-items: center;
+                                                                                                                                                      animation: logoPulse 2s infinite;
+                                                                                                                                                      }
+
+                                                                                                                                                      .profile-geoid .geoid-core {
+                                                                                                                                                        width: 65px;
+                                                                                                                                                          height: 65px;
+                                                                                                                                                            background: #3d42bc;
+                                                                                                                                                              border-radius: 50%;
+                                                                                                                                                                box-shadow: 0 0 25px #5e9fff;
+                                                                                                                                                                }
+
+                                                                                                                                                                .profile-container h2 {
+                                                                                                                                                                  margin-bottom: 12px;
+                                                                                                                                                                  }
+
+                                                                                                                                                                  .profile-container p {
+                                                                                                                                                                    color: #a5a8d8;
+                                                                                                                                                                      margin: 12px 0;
+                                                                                                                                                                      }
+
+                                                                                                                                                                      /* MAIN APP */
+
+                                                                                                                                                                      #main-app {
+                                                                                                                                                                        min-height: 100vh;
+                                                                                                                                                                          padding: 25px 15px;
+                                                                                                                                                                            text-align: center;
+                                                                                                                                                                            }
+
+                                                                                                                                                                            .app-header {
+                                                                                                                                                                              margin-bottom: 35px;
+                                                                                                                                                                              }
+
+                                                                                                                                                                              .app-header h1 {
+                                                                                                                                                                                letter-spacing: 5px;
+                                                                                                                                                                                  color: #a49aff;
+                                                                                                                                                                                  }
+
+                                                                                                                                                                                  .app-header p {
+                                                                                                                                                                                    color: #6bbdff;
+                                                                                                                                                                                      font-size: 11px;
+                                                                                                                                                                                        letter-spacing: 2px;
+                                                                                                                                                                                          margin-top: 8px;
+                                                                                                                                                                                          }
+
+                                                                                                                                                                                          .intelligence-area {
+                                                                                                                                                                                            display: flex;
+                                                                                                                                                                                              flex-direction: column;
+                                                                                                                                                                                                align-items: center;
+                                                                                                                                                                                                  gap: 15px;
+                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                  /* GEOID */
+
+                                                                                                                                                                                                  .geoid {
+                                                                                                                                                                                                    position: relative;
+                                                                                                                                                                                                      width: 220px;
+                                                                                                                                                                                                        height: 220px;
+                                                                                                                                                                                                          border: 2px solid #528cff;
+                                                                                                                                                                                                            border-radius: 50%;
+                                                                                                                                                                                                              display: grid;
+                                                                                                                                                                                                                place-items: center;
+                                                                                                                                                                                                                  box-shadow: 0 0 25px #3222c9, inset 0 0 30px #182e85;
+                                                                                                                                                                                                                    animation: geoidPulse 3s infinite;
+                                                                                                                                                                                                                      transition: all 0.5s ease;
+                                                                                                                                                                                                                      }
+
+                                                                                                                                                                                                                      #geoid-canvas {
+                                                                                                                                                                                                                        position: absolute;
+                                                                                                                                                                                                                          inset: 0;
+                                                                                                                                                                                                                            width: 100%;
+                                                                                                                                                                                                                              height: 100%;
+                                                                                                                                                                                                                              }
+
+                                                                                                                                                                                                                              .geoid-core {
+                                                                                                                                                                                                                                width: 85px;
+                                                                                                                                                                                                                                  height: 85px;
+                                                                                                                                                                                                                                    border-radius: 50%;
+                                                                                                                                                                                                                                      background: radial-gradient(circle, #7a8fff, #29207d);
+                                                                                                                                                                                                                                        box-shadow: 0 0 35px #649bff;
+                                                                                                                                                                                                                                          position: relative;
+                                                                                                                                                                                                                                            z-index: 1;
+                                                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                                                            .geoid-eye {
+                                                                                                                                                                                                                                              position: absolute;
+                                                                                                                                                                                                                                                width: 9px;
+                                                                                                                                                                                                                                                  height: 13px;
+                                                                                                                                                                                                                                                    border-radius: 50%;
+                                                                                                                                                                                                                                                      background: white;
+                                                                                                                                                                                                                                                        top: 35px;
+                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                        .left-eye {
+                                                                                                                                                                                                                                                          left: 22px;
+                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                          .right-eye {
+                                                                                                                                                                                                                                                            right: 22px;
+                                                                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                                                                            .verified-mark {
+                                                                                                                                                                                                                                                              position: absolute;
+                                                                                                                                                                                                                                                                top: 5px;
+                                                                                                                                                                                                                                                                  right: 5px;
+                                                                                                                                                                                                                                                                    width: 32px;
+                                                                                                                                                                                                                                                                      height: 32px;
+                                                                                                                                                                                                                                                                        border-radius: 50%;
+                                                                                                                                                                                                                                                                          background: #087bdb;
+                                                                                                                                                                                                                                                                            border: 2px solid white;
+                                                                                                                                                                                                                                                                              display: grid;
+                                                                                                                                                                                                                                                                                place-items: center;
+                                                                                                                                                                                                                                                                                  font-weight: bold;
+                                                                                                                                                                                                                                                                                    z-index: 3;
+                                                                                                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                                                                                                    .is-speaking {
+                                                                                                                                                                                                                                                                                      animation: speakingPulse 0.6s infinite alternate;
+                                                                                                                                                                                                                                                                                      }
+
+                                                                                                                                                                                                                                                                                      #sci-greeting {
+                                                                                                                                                                                                                                                                                        color: #a49aff;
+                                                                                                                                                                                                                                                                                          letter-spacing: 3px;
+                                                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                                                          #sci-status,
+                                                                                                                                                                                                                                                                                          #voice-status {
+                                                                                                                                                                                                                                                                                            color: #55baff;
+                                                                                                                                                                                                                                                                                              font-size: 12px;
+                                                                                                                                                                                                                                                                                              }
+
+                                                                                                                                                                                                                                                                                              /* SHAPES */
+
+                                                                                                                                                                                                                                                                                              .shape-controls {
+                                                                                                                                                                                                                                                                                                margin: 40px auto;
+                                                                                                                                                                                                                                                                                                  max-width: 500px;
+                                                                                                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                                                                                                  .shape-controls h3,
+                                                                                                                                                                                                                                                                                                  .features h3 {
+                                                                                                                                                                                                                                                                                                    color: #9c9bff;
+                                                                                                                                                                                                                                                                                                      margin-bottom: 18px;
+                                                                                                                                                                                                                                                                                                        letter-spacing: 2px;
+                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                        .shape-button {
+                                                                                                                                                                                                                                                                                                          margin: 5px;
+                                                                                                                                                                                                                                                                                                            padding: 10px 16px;
+                                                                                                                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                                                                                                                            .geoid.circle {
+                                                                                                                                                                                                                                                                                                              border-radius: 50%;
+                                                                                                                                                                                                                                                                                                              }
+
+                                                                                                                                                                                                                                                                                                              .geoid.triangle {
+                                                                                                                                                                                                                                                                                                                border-radius: 0;
+                                                                                                                                                                                                                                                                                                                  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+                                                                                                                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                                                                                                                  .geoid.satellite {
+                                                                                                                                                                                                                                                                                                                    border-radius: 18px;
+                                                                                                                                                                                                                                                                                                                      width: 250px;
+                                                                                                                                                                                                                                                                                                                        height: 140px;
+                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                        .geoid.square {
+                                                                                                                                                                                                                                                                                                                          border-radius: 15px;
+                                                                                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                                                                                          .geoid.hexagon {
+                                                                                                                                                                                                                                                                                                                            border-radius: 0;
+                                                                                                                                                                                                                                                                                                                              clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+                                                                                                                                                                                                                                                                                                                              }
+
+                                                                                                                                                                                                                                                                                                                              .geoid.diamond {
+                                                                                                                                                                                                                                                                                                                                border-radius: 0;
+                                                                                                                                                                                                                                                                                                                                  transform: rotate(45deg);
+                                                                                                                                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                                                                                                                                  .geoid.star {
+                                                                                                                                                                                                                                                                                                                                    border-radius: 0;
+                                                                                                                                                                                                                                                                                                                                      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 94%, 50% 72%, 21% 94%, 32% 57%, 2% 35%, 39% 35%);
+                                                                                                                                                                                                                                                                                                                                      }
+
+                                                                                                                                                                                                                                                                                                                                      /* FEATURES */
+
+                                                                                                                                                                                                                                                                                                                                      .features {
+                                                                                                                                                                                                                                                                                                                                        max-width: 650px;
+                                                                                                                                                                                                                                                                                                                                          margin: 40px auto;
+                                                                                                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                                                                                                          .feature-grid {
+                                                                                                                                                                                                                                                                                                                                            display: grid;
+                                                                                                                                                                                                                                                                                                                                              grid-template-columns: repeat(2, 1fr);
+                                                                                                                                                                                                                                                                                                                                                gap: 13px;
+                                                                                                                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                                                                                                                .feature-button {
+                                                                                                                                                                                                                                                                                                                                                  min-height: 65px;
+                                                                                                                                                                                                                                                                                                                                                    border-radius: 15px;
+                                                                                                                                                                                                                                                                                                                                                      background: linear-gradient(135deg, #17104b, #102c67);
+                                                                                                                                                                                                                                                                                                                                                        font-size: 11px;
+                                                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                                                        footer {
+                                                                                                                                                                                                                                                                                                                                                          margin-top: 50px;
+                                                                                                                                                                                                                                                                                                                                                            color: #7776c5;
+                                                                                                                                                                                                                                                                                                                                                              font-size: 11px;
+                                                                                                                                                                                                                                                                                                                                                                line-height: 2;
+                                                                                                                                                                                                                                                                                                                                                                  letter-spacing: 2px;
+                                                                                                                                                                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                                                                                                                                                                  /* ANIMATIONS */
+
+                                                                                                                                                                                                                                                                                                                                                                  @keyframes logoPulse {
+                                                                                                                                                                                                                                                                                                                                                                    0%, 100% {
+                                                                                                                                                                                                                                                                                                                                                                        transform: scale(1);
+                                                                                                                                                                                                                                                                                                                                                                            box-shadow: 0 0 25px #4535ff;
+                                                                                                                                                                                                                                                                                                                                                                              }
+                                                                                                                                                                                                                                                                                                                                                                                50% {
+                                                                                                                                                                                                                                                                                                                                                                                    transform: scale(1.06);
+                                                                                                                                                                                                                                                                                                                                                                                        box-shadow: 0 0 45px #168fff;
+                                                                                                                                                                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                                                                                                                                                          @keyframes geoidPulse {
+                                                                                                                                                                                                                                                                                                                                                                                            0%, 100% {
+                                                                                                                                                                                                                                                                                                                                                                                                box-shadow: 0 0 25px #3222c9;
+                                                                                                                                                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                                                                                                                                                    50% {
+                                                                                                                                                                                                                                                                                                                                                                                                        box-shadow: 0 0 45px #087bdb;
+                                                                                                                                                                                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                                                                                                                                                                          @keyframes speakingPulse {
+                                                                                                                                                                                                                                                                                                                                                                                                            from {
+                                                                                                                                                                                                                                                                                                                                                                                                                transform: scale(1);
+                                                                                                                                                                                                                                                                                                                                                                                                                    box-shadow: 0 0 25px #426fff;
+                                                                                                                                                                                                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                                                                                                                                                                                                        to {
+                                                                                                                                                                                                                                                                                                                                                                                                                            transform: scale(1.12);
+                                                                                                                                                                                                                                                                                                                                                                                                                                box-shadow: 0 0 60px #168fff;
+                                                                                                                                                                                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                  @keyframes buttonGlow {
+                                                                                                                                                                                                                                                                                                                                                                                                                                    0%, 100% {
+                                                                                                                                                                                                                                                                                                                                                                                                                                        box-shadow: 0 0 12px #3422b8;
+                                                                                                                                                                                                                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                                                                                                                                                                                                                            50% {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                box-shadow: 0 0 30px #168fff;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                  @media (max-width: 400px) {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    .intro-content h1 {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        font-size: 27px;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            .geoid {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                width: 190px;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    height: 190px;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
